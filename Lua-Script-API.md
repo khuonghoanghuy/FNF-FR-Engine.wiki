@@ -6,3 +6,4 @@ function onUpdate(elapsed)
     end
 end
 ```
+> `switchState(name:String)` can only switch onto custom state only!
