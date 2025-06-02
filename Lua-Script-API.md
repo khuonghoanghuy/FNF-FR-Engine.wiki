@@ -6,4 +6,11 @@ function onUpdate(elapsed)
     end
 end
 ```
-> `switchState(name:String)` can only switch onto custom state only!
+Or even you can also switch to the exists source state like:
+```lua
+function onUpdate(elapsed)
+    if keyboardJustPressed("P") then
+       switchState("states.TitleState") -- will switch to Title State
+    end
+end
+```
