@@ -15,3 +15,6 @@ function onCreate() {
 }
 ```
 > `addHaxeScript(name:String)` can only get the function only!
+
+* `createRuntimeShader(shaderName:String)`: Create a shader
+* `initLuaShader(name:String, ?glslVersion:Int = 120)`: Preloaded a shaders to run
