@@ -4,8 +4,8 @@ The states must be on `mods/<mods-name>/states/<name-states>.lua` or `mods/<mods
 
 For modify states, you can also do like the same: `mods<mods-name>/states/<name-classes>.lua` or `mods<mods-name>/states/<name-classes>.hx`
 
-### Example:
-#### Modify state:
+## Example:
+### Modify state:
 ```lua
 -- this code is try to modify the object on logoBl
 -- the code will on mods/<mods-name>/states/TitleState.lua
@@ -13,7 +13,7 @@ function onCreate()
    setProperty("logoBl.alpha", 0)
 end
 ```
-#### Create own states
+### Create own states
 this is a bit tricky, to do this, try modify one class first
 
 the code try modify is on `mods/<mods-name>/states/TitleState.lua`
@@ -35,5 +35,5 @@ function onCreate()
 end
 ```
 
-### Note
+## Note
 Lua Custom State still not done yet, for fully making custom state, i suggest u guy using hscript
