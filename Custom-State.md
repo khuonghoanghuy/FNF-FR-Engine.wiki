@@ -7,7 +7,7 @@ For modify states, you can also do like the same: `mods<mods-name>/states/<name-
 ## Example:
 ### Modify state:
 ```lua
--- this code is try to modify the object on logoBl
+-- this code is try to modify the object logoBl on TitleState
 -- the code will on mods/<mods-name>/states/TitleState.lua
 function onCreate()
    setProperty("logoBl.alpha", 0)
