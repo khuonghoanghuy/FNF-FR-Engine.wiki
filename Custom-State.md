@@ -34,6 +34,3 @@ function onCreate()
    addLuaText("daText") -- a text will added on `myState.lua`
 end
 ```
-
-## Note
-Lua Custom State still not done yet, for fully making custom state, i suggest u guy using hscript
