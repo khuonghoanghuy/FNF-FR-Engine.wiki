@@ -34,3 +34,7 @@ function onCreate()
    addLuaText("daText") -- a text will added on `myState.lua`
 end
 ```
+
+## Support Classes
+Right now, Forreal Engine allow you to modify the exists states such as:
+- States: TitleState, MainMenuState, FreeplayState, StoryMenuState
