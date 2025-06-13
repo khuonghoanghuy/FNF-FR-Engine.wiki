@@ -34,6 +34,17 @@ function onCreate()
    addLuaText("daText") -- a text will added on `myState.lua`
 end
 ```
+### Switch to exists states
+```lua
+-- this code is allow player to switch to MainMenuState by pressing `P`
+-- the code will on mods/<mods-name>/states/TitleState.lua
+
+function onUpdate(elapsed)
+   if keyboardJustPressed("P") then -- a event will trigger when player press P on title screen
+      switchState("states.MainMenuState") -- after pressing P, the game will run like `FlxG.switchState(new MainMenuState());`
+   end
+end
+```
 
 ## Support Classes
 Right now, Forreal Engine allow you to modify the exists states such as:
