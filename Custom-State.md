@@ -2,7 +2,7 @@ This engine allow you to make your own custom state
 
 The states must be on `mods/<mods-name>/states/<name-states>.lua` or `mods/<mods-name>/states/<name-states>.hx`
 
-For modify states, you can also do like the same: `mods<mods-name>/states/<name-classes>.lua` or `mods<mods-name>/states/<name-classes>.hx`
+For modify states, you can also do like the same: `mods/<mods-name>/states/<name-classes>.lua` or `mods/<mods-name>/states/<name-classes>.hx`
 
 ## Example:
 ### Modify state:
